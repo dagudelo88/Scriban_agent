@@ -1,11 +1,12 @@
 'use client'
 
 import ReactFlow from 'react-flow-renderer'
+import 'react-flow-renderer/dist/style.css'
 
 export function AgentCanvas() {
   return (
     <div className="h-full w-full">
-      <ReactFlow elements={[]} />
+      <ReactFlow nodes={[]} edges={[]} />
     </div>
   )
 }
